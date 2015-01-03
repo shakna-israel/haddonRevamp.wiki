@@ -83,3 +83,5 @@ allows you to preview the file you are working on, and see it almost as it would
 Metadata is very important.
 
 Prose can simply using it, thankfully.
+
+[Go here for managing Metadata.](https://github.com/shakna-israel/haddonRevamp/wiki/Metadata)
