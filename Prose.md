@@ -1,6 +1,6 @@
 # Prose
 
-The management platform, so the system which is used to edit all the main files, is called [Prose.Io](http://prose.io).
+The management platform, so the system which is used to edit all the main files, is called [Prose.io](http://prose.io).
 
 ## Security
 
