@@ -7,4 +7,4 @@ Once you have logged into Prose, you can click on files to access them.
 
 It has *two* modes.
 
-*Edit Mode* and *Preview Mode*.
+[*Edit Mode* and *Preview Mode*.](https://github.com/shakna-israel/haddonRevamp/wiki/Edit-&-Preview-Mode)
