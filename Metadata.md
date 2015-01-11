@@ -1,6 +1,6 @@
 ## Metadata
 
-**Courses**
+## Courses
 
 If you are *editing a course, inside the _posts folder,* it appears most simply.
 
@@ -50,75 +50,60 @@ Add appropriate search words in the tags section, seperating **not* with *spaces
 
 ![Tags](https://imgur.com/oli2GET.jpg)
 
-**Pages**
+## Pages
 
-If you are *editing a standard page, located in no folder*, metadata does not appear simply.
+Editing Metadata for pages is almost the same as above, but there are a few changes, such as being able to change the image gallery.
 
-![Raw Metadata](https://imgur.com/K74i06s.jpg)
+Inside the *_pages* folder, you can modify normal pages.
 
-Usually, the data is very straight forward, and easy to manipulate.
+The Metadata button 
 
-However, **if you are wishing to create a new page**, it would likely be best to copy an existing page and modify it.
+![Metadata](https://imgur.com/CU4u8bg.jpg)
 
-For more information, the raw metadata breaks down like so:
+will show you this form:
 
-```
-layout: page
-```
+![Page Metadata](https://imgur.com/qHJ829e.jpg)
 
-This specifies the template for the page to use. There are two templates. *post* and *page*.
+First, note the **Page Link**.
 
-You would want *page*.
+This is very *important* and *dangerous*.
 
-```
-permalink: /about/
-```
+Changing it may break pre-existing links.
 
-The permalink refers to the URL of the webpage.
+The link, e.g. */about/* is *preceded* by *haddonlearning.org.au*.
 
-In the example shown, the webpage would be located at https://haddonlearning.org.au/about/
+For example:
 
-```
-tags:
-  - about
-  - contact
-  - map
-```
+![Page Link](https://imgur.com/IKIUsbT.jpg)
 
-Tags are defined by a list that aid in the search function of the website, and ensuring search engines such as Google can find all your pages.
+will become:
 
-```
-modified:{}
-```
+![Browser Page Link](https://imgur.com/HOJG9VI.jpg)
 
-Used by the RSS feed, and the search function, this lets both know if you have changed a page. It is currently displaying no information.
+in your web browser.
 
-If you modify a page, you would change it like so:
+Next, **Tags**
 
-```
-modified:12-22-2014
-```
+Tags work the same way as with posts.
 
-Using a MM-DD-YYYY format.
+Add appropriate search words in the tags section, seperating **not* with *spaces*, but with **commas**.
 
-```
-slider:true
-```
+![Tags](https://imgur.com/oli2GET.jpg)
 
-This enables the gallery on a webpage.
+Next, we have the **Image Gallery** options.
 
-However, once enabled, you must set at least one image. (See below).
+These can be finicky.
 
-```
-slide1_image: DSCF0069.jpg
+First, if you want a gallery, tick the box. If not, untick the box.
 
-slide2_image: DSCF2378.jpg
+![Image Gallery Tickbox](https://imgur.com/QbQ4pck.jpg)
 
-slide3_image: SB_18790242.jpg
-```
+If you just wished to get rid of a gallery, you're done.
 
-This enables three images for the gallery, the optimum number.
+If you want to create a gallery, you **must** fill in the next three boxes.
 
-The images are the file names of images located inside the img folder, within the assets folder.
+![Image Gallery Links](https://imgur.com/kWGENLm.jpg)
 
-[Click here to see files](https://github.com/shakna-israel/haddonRevamp/tree/gh-pages/assets/img).
+Each of these names refers to an image in the [Image folder](https://github.com/shakna-israel/haddonRevamp/tree/gh-pages/assets/img).
+
+Copy the name **exactly** as you see it in that folder, it is **case-sensitive**.
